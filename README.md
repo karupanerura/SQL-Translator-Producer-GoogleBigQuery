@@ -1,4 +1,4 @@
-[![Actions Status](https://github.com/karupanerura/SQL-Translator-Producer-GoogleBigQuery/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/SQL-Translator-Producer-GoogleBigQuery/actions) [![Coverage Status](http://codecov.io/github/karupanerura/SQL-Translator-Producer-GoogleBigQuery/coverage.svg?branch=master)](https://codecov.io/github/karupanerura/SQL-Translator-Producer-GoogleBigQuery?branch=master)
+[![Actions Status](https://github.com/karupanerura/SQL-Translator-Producer-GoogleBigQuery/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/SQL-Translator-Producer-GoogleBigQuery/actions)
 # NAME
 
 SQL::Translator::Producer::GoogleBigQuery - Google BigQuery specific producer for SQL::Translator
